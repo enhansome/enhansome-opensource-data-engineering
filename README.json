@@ -92,10 +92,10 @@
             "language": "Go",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T12:48:15Z",
-            "open_issues": 452,
+            "open_issues": 454,
             "owner": "treeverse",
             "repo": "lakeFS",
-            "stars": 5595,
+            "stars": 5594,
             "topics": [
               "apache-spark",
               "apache-sparksql",
@@ -132,11 +132,11 @@
             "id": 139199684,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T08:47:10Z",
+            "last_commit": "2026-11-28T08:34:31Z",
             "open_issues": 810,
             "owner": "PrefectHQ",
             "repo": "prefect",
-            "stars": 24253,
+            "stars": 24255,
             "topics": [
               "automation",
               "data",
@@ -169,10 +169,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T17:53:56Z",
-            "open_issues": 2634,
+            "open_issues": 2635,
             "owner": "dagster-io",
             "repo": "dagster",
-            "stars": 16485,
+            "stars": 16487,
             "topics": [
               "analytics",
               "dagster",
@@ -198,7 +198,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:38:39.683Z",
+    "last_updated": "2026-11-28T18:28:21.201Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome List of Open-Source Data Engineering Projects",
