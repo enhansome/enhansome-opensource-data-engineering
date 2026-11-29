@@ -136,7 +136,7 @@
             "open_issues": 810,
             "owner": "PrefectHQ",
             "repo": "prefect",
-            "stars": 24255,
+            "stars": 24259,
             "topics": [
               "automation",
               "data",
@@ -169,10 +169,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T17:53:56Z",
-            "open_issues": 2635,
+            "open_issues": 2634,
             "owner": "dagster-io",
             "repo": "dagster",
-            "stars": 16487,
+            "stars": 16491,
             "topics": [
               "analytics",
               "dagster",
@@ -198,7 +198,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:28:21.201Z",
+    "last_updated": "2026-11-29T18:51:49.292Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome List of Open-Source Data Engineering Projects",
@@ -210,7 +210,7 @@
       "open_issues": 30,
       "owner": "gunnarmorling",
       "repo": "awesome-opensource-data-engineering",
-      "stars": 3316,
+      "stars": 3318,
       "topics": [
         "awesome-list",
         "data-engineering"
